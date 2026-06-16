@@ -1,0 +1,6 @@
+{
+  "name": "Sristi Healthcare",
+  "description": "A comprehensive healthcare web application for doctor appointment booking, real-time patient queue tracking, and administrative healthcare management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
